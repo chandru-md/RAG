@@ -1,0 +1,26 @@
+
+    Python Programming Introduction
+
+    Python is a high-level, interpreted programming language known for its
+    simplicity and readability. It is widely used in web development, data
+    science, machine learning, automation, and many other fields.
+
+    Key Features:
+    - Easy to learn syntax, similar to plain English
+    - Large standard library with built-in modules
+    - Cross-platform support (Windows, macOS, Linux)
+    - Strong community and ecosystem of third-party packages
+
+    Basic Concepts:
+    - Variables: Used to store data values
+    - Data Types: Common types include integers, floats, strings, and lists
+    - Control Flow: if/else statements, loops
+    - Functions: Reusable blocks of code
+    - Modules: Collections of functions and classes
+
+    Applications of Python:
+    - Web frameworks like Django and Flask
+    - Data analysis with Pandas and NumPy
+    - Machine learning with Scikit-learn and TensorFlow
+    - Automation and scripting
+    - Game development and GUI applications

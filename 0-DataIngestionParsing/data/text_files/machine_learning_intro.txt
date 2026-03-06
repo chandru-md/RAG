@@ -1,0 +1,33 @@
+
+
+    Machine Learning Introduction
+
+    Machine Learning (ML) is a branch of Artificial Intelligence (AI) that focuses
+    on building systems that can learn from data and improve their performance
+    without being explicitly programmed.
+
+    Key Concepts:
+    - Data: The foundation of ML. Models learn patterns from structured or
+    unstructured data.
+    - Features: Attributes or variables used to make predictions.
+    - Labels: The target outcomes we want the model to predict.
+    - Training: The process of feeding data into an algorithm so it can learn.
+    - Model: The mathematical representation of learned patterns.
+    - Evaluation: Measuring how well a model performs on unseen data.
+
+    Types of Machine Learning:
+    1. Supervised Learning: Models learn from labeled data (e.g., predicting house
+    prices from features like size and location).
+    2. Unsupervised Learning: Models find hidden patterns in unlabeled data
+    (e.g., clustering customers by purchasing behavior).
+    3. Reinforcement Learning: Models learn by interacting with an environment and
+    receiving feedback (e.g., training a robot to walk).
+
+    Applications:
+    - Image and speech recognition
+    - Natural language processing
+    - Recommendation systems
+    - Fraud detection
+    - Autonomous vehicles
+
+    

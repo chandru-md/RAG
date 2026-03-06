@@ -1,0 +1,23 @@
+
+
+    LangChain Introduction
+
+    LangChain is a powerful framework for building applications with language models. It provides tools for data ingestion, document processing, and integration with various LLMs. With LangChain, you can easily create applications that leverage the capabilities of language models to solve complex problems and build intelligent systems.
+
+
+    LangChain is a framework designed to simplify the development of applications
+    that use large language models (LLMs). It provides modular components for
+    working with prompts, documents, memory, and chains of operations.
+
+    One key feature is text splitting. Large documents often need to be broken
+    down into smaller, manageable chunks before they can be processed by LLMs.
+    LangChain offers several splitters:
+
+    - RecursiveCharacterTextSplitter: Splits text into chunks by recursively
+    reducing size until it fits within the desired limit.
+    - CharacterTextSplitter: Splits text based on character count.
+    - TokenTextSplitter: Splits text based on tokens, which align more closely
+    with how LLMs process input.
+
+    These tools make it easier to prepare documents for embedding, retrieval,
+    and question-answering tasks.
