@@ -1,0 +1,1 @@
+This repository implements a Retrieval-Augmented Generation (RAG) system that integrates document retrieval with large language models. By retrieving relevant context from external data sources and feeding it into the model, the system improves response accuracy, reduces hallucinations, and enables knowledge-grounded question answering.
